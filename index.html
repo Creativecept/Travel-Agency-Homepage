@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanderlust Travel - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <a href="#" class="logo">
+            <svg
+              class="logo-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>SimraWorld</span>
+          </a>
+
+          <div class="nav-links" id="navLinks">
+            <a href="#destinations">Destinations</a>
+            <a href="#deals">Deals</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <button class="btn-primary">Book Now</button>
+          </div>
+
+          <button class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title fade-in">Discover Your Next Adventure</h1>
+          <p class="hero-subtitle fade-in-delay">
+            Explore breathtaking destinations around the world with exclusive
+            deals and personalized experiences
+          </p>
+
+          <div class="search-box fade-in-delay-2">
+            <div class="search-input-group">
+              <svg
+                class="search-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+              </svg>
+              <input
+                type="text"
+                placeholder="Where do you want to go?"
+                class="search-input"
+              />
+            </div>
+            <button class="search-btn">Search</button>
+          </div>
+
+          <div class="stats">
+            <div class="stat-item">
+              <div class="stat-number">150+</div>
+              <div class="stat-label">Destinations</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50K+</div>
+              <div class="stat-label">Happy Travelers</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">4.9★</div>
+              <div class="stat-label">Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <h2>Popular Destinations</h2>
+          <p>Handpicked destinations for unforgettable experiences</p>
+        </div>
+
+        <div class="destination-grid">
+          <!-- Destination Card 1 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80"
+                alt="Paris, France"
+              />
+              <div class="card-badge">Featured</div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Paris, France</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(1.2k)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Experience the city of lights and romance with iconic landmarks
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$1,299</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 2 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
+                alt="Santorini, Greece"
+              />
+              <div class="card-badge hot">Hot Deal</div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Santorini, Greece</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(980)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Stunning sunsets and white-washed buildings on volcanic cliffs
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$1,599</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 3 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80"
+                alt="Tokyo, Japan"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Tokyo, Japan</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(1.5k)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Modern metropolis meets ancient traditions and culture
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$1,899</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 4 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+                alt="Swiss Alps"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Swiss Alps</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(856)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Majestic mountains and pristine alpine landscapes
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$2,199</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 5 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80"
+                alt="Bali, Indonesia"
+              />
+              <div class="card-badge">Featured</div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Bali, Indonesia</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(1.8k)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Tropical paradise with beaches, temples, and rice terraces
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$999</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 6 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800&q=80"
+                alt="Maldives"
+              />
+              <div class="card-badge hot">Hot Deal</div>
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Maldives</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(2.1k)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Luxury overwater villas and crystal-clear turquoise waters
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$2,499</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 7 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=800&q=80"
+                alt="New York, USA"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>New York, USA</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(1.4k)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                The city that never sleeps with endless entertainment
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$1,399</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Destination Card 8 -->
+          <div class="destination-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800&q=80"
+                alt="Dubai, UAE"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Dubai, UAE</h3>
+                <div class="rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(1.1k)</span>
+                </div>
+              </div>
+              <p class="card-description">
+                Luxury shopping, ultramodern architecture, and desert safaris
+              </p>
+              <div class="card-footer">
+                <div class="price">
+                  <span class="price-label">From</span>
+                  <span class="price-amount">$1,799</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Deals Section -->
+    <section class="deals" id="deals">
+      <div class="container">
+        <div class="section-header">
+          <h2>Special Deals</h2>
+          <p>Limited time offers you don't want to miss</p>
+        </div>
+
+        <div class="deals-grid">
+          <div class="deal-card">
+            <div class="deal-content">
+              <div class="deal-badge">Save 30%</div>
+              <h3>Summer Escape</h3>
+              <p>
+                Book any beach destination and save up to 30% on your entire
+                trip
+              </p>
+              <button class="btn-deal">Claim Deal</button>
+            </div>
+            <div class="deal-image">
+              <img
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80"
+                alt="Summer Beach"
+              />
+            </div>
+          </div>
+
+          <div class="deal-card">
+            <div class="deal-content">
+              <div class="deal-badge">Save 25%</div>
+              <h3>City Explorer</h3>
+              <p>
+                Explore European cities with exclusive discounts on hotels and
+                tours
+              </p>
+              <button class="btn-deal">Claim Deal</button>
+            </div>
+            <div class="deal-image">
+              <img
+                src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600&q=80"
+                alt="European City"
+              />
+            </div>
+          </div>
+
+          <div class="deal-card">
+            <div class="deal-content">
+              <div class="deal-badge">Save 40%</div>
+              <h3>Adventure Package</h3>
+              <p>
+                Mountain adventures with accommodation, guides, and equipment
+                included
+              </p>
+              <button class="btn-deal">Claim Deal</button>
+            </div>
+            <div class="deal-image">
+              <img
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80"
+                alt="Mountain Adventure"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="newsletter-text">
+            <h2>Get Exclusive Travel Deals</h2>
+            <p>
+              Subscribe to our newsletter and receive the best travel offers
+              directly in your inbox
+            </p>
+          </div>
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="newsletter-input"
+              required
+            />
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <h3 class="footer-title">
+              <svg
+                class="footer-logo"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              SimraWorld
+            </h3>
+            <p>
+              Your trusted partner for unforgettable journeys around the world.
+              Making travel dreams come true since 2010.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4>Company</h4>
+            <ul class="footer-links">
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#careers">Careers</a></li>
+              <li><a href="#press">Press</a></li>
+              <li><a href="#blog">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Support</h4>
+            <ul class="footer-links">
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#booking">Booking Help</a></li>
+              <li><a href="#cancellation">Cancellation Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#privacy">Privacy Policy</a></li>
+              <li><a href="#terms">Terms of Service</a></li>
+              <li><a href="#cookies">Cookie Policy</a></li>
+              <li><a href="#sitemap">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 SimraWorld. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
